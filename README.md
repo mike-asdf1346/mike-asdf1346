@@ -24,7 +24,7 @@ And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.g
 註: 我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@
   
 <div align="center">
-  <h1><br>📊Status</h1>
+  <h1><br>-- Status --</h1>
   <table>
     <tr>
       <td><img src="https://github-readme-streak-stats.herokuapp.com?user=mike-asdf1346&theme=dark&timezone=%2B8" /></a></td>
@@ -33,7 +33,7 @@ And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.g
   </table>
 </div>
 
-<h1 align="center">Currently learning</h1>
+<h1 align="center">-- Currently learning --</h1>
 <div align="center">
 <h2>Language</h2>
 <img src="https://skillicons.dev/icons?i=py,java,c,html,css,js,lua,go,bash" />
