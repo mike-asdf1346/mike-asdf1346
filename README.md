@@ -10,15 +10,13 @@
   </figure>
 
 
-### 📢 My name is **Mike**, with a nickname of **JellyPie**<br>    
+### My name is **Mike**, with a nickname of **JellyPie**<br>
     
-   
-### ✍️ My blog --> [Mike's Blog](https://mike-asdf1346.github.io/)<br>  
-    
-    
-### 💻 Interested in Cybersecurity & Linux<br>
-  
+### Interested in Cybersecurity & Linux<br>
 
+### Currently Learning
+I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking. Such as nmap, TCP/IP, and many others. (我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@)
+  
   
 <div align="center">
   <h1><br>📊Status</h1>
@@ -30,20 +28,12 @@
   </table>
 </div>
 
-<h1 align="center">💻Skills</h1>
+<h1 align="center">Currently learning</h1>
 <div align="center">
 <h2>Language</h2>
-<img src="https://skillicons.dev/icons?i=py,c,html,css,js,lua,pycharm" />
+<img src="https://skillicons.dev/icons?i=py,c,js,lua" />
 <h2>Tool</h2>
 <img src="https://skillicons.dev/icons?i=astro,git,docker,vscode" />
-<h2>System & distro</h2>
-<img src="https://skillicons.dev/icons?i=windows,linux,arch,kali,ubuntu" />
-<h2>Social</h2>
-<img src="https://skillicons.dev/icons?i=github,discord,instagram,gmail" />
+<h2>Sys</h2>
+<img src="https://skillicons.dev/icons?i=arch,kali" />
 </div>
-<!--
-<h1 align="center">-- Finished --</h1>
-<div align="center">
-  <img src="https://media1.tenor.com/m/jrCMZpT8QxIAAAAd/bocchi-the-rock-kita-ikuyo.gif" />
-  </div>
--->
