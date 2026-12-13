@@ -10,13 +10,18 @@
   </figure>
 
 
-### My name is **Mike**, with a nickname of **JellyPie**<br>
-    
-### Interested in Cybersecurity & Linux<br>
-
-### Currently Learning
-I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking. Such as nmap, TCP/IP, and many others. (我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@)
-  
+<br>
+<br>
+<br>
+<br>
+<br>
+   
+## Currently Learning
+Welcome here! My name is **Mike**, you could also call me **JellyPie**. I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking. Such as nmap, TCP/IP, and many others.   
+   
+And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.github.io/)
+   
+註: 我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@
   
 <div align="center">
   <h1><br>📊Status</h1>
@@ -31,9 +36,9 @@ I'm now mostly working on C lang basics, web security, CTF and Kali for learning
 <h1 align="center">Currently learning</h1>
 <div align="center">
 <h2>Language</h2>
-<img src="https://skillicons.dev/icons?i=py,c,js,lua" />
+<img src="https://skillicons.dev/icons?i=py,java,c,html,css,js,lua,go,bash" />
 <h2>Tool</h2>
 <img src="https://skillicons.dev/icons?i=astro,git,docker,vscode" />
-<h2>Sys</h2>
-<img src="https://skillicons.dev/icons?i=arch,kali" />
+<h2>System</h2>
+<img src="https://skillicons.dev/icons?i=arch,kali,ubuntu" />
 </div>
