@@ -21,7 +21,7 @@ Welcome here! My name is **Mike**, you could also call me **JellyPie**. I really
    
 And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.github.io/)
    
-註: 我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@
+註: 我只是一個蔡雞 CTF player 拜託各路電神不要電爆我🙏 @@
   
 <div align="center">
   <h1><br>-- To improve --</h1>
