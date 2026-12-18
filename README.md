@@ -17,14 +17,14 @@
 <br>
    
 ## What am I working on
-Welcome here! My name is **Mike**, you could also call me **JellyPie**. I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking. Such as nmap, TCP/IP, and many others.   
+Welcome here! My name is **Mike**, you could also call me **JellyPie**. I really love exploring Linux, especially each desktop enviroment! And I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking. Such as nmap, TCP/IP, and many others.   
    
 And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.github.io/)
    
 註: 我只是一位 rookie CTF player 拜託各路電神不要電爆我🙏 @@
   
 <div align="center">
-  <h1><br>-- Status --</h1>
+  <h1><br>-- To improve --</h1>
   <table>
     <tr>
       <td><img src="https://github-readme-streak-stats.herokuapp.com?user=mike-asdf1346&theme=dark&timezone=%2B8" /></a></td>
