@@ -17,7 +17,7 @@
 <br>
    
 ## What am I working on
-Welcome here! My name is **Mike**, you could also call me **JellyPie**. I really love exploring Linux, especially each desktop enviroment! And I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration testing n networking.    
+Welcome here! My name is **Mike**, you could also call me **JellyPie**. I really love exploring Linux, especially each desktop enviroment! And I'm now mostly working on C lang basics, web security, CTF and Kali for learning penetration n networking.    
    
 And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.github.io/)
    
