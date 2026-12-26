@@ -36,7 +36,7 @@ And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.g
 <h1 align="center">-- Currently learning --</h1>
 <div align="center">
 <h2>Language</h2>
-<img src="https://skillicons.dev/icons?i=py,java,c,js,lua,go,php,bash" />
+<img src="https://skillicons.dev/icons?i=py,java,c,html,css,js,lua,go,php,bash,shell" />
 <h2>Tool</h2>
 <img src="https://skillicons.dev/icons?i=astro,git,docker,vscode" />
 <h2>System</h2>
