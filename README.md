@@ -40,5 +40,5 @@ And this is my personal blog built with astro --> [Blog](https://mike-asdf1346.g
 <h2>Tool</h2>
 <img src="https://skillicons.dev/icons?i=astro,git,docker,vscode" />
 <h2>System</h2>
-<img src="https://skillicons.dev/icons?i=arch,kali,ubuntu" />
+<img src="https://skillicons.dev/icons?i=windows,arch,kali,ubuntu" />
 </div>
